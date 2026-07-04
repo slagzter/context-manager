@@ -54,7 +54,6 @@ contribution is the composition and the reproducible audit, not the primitives.
 | **Tier 2b** — real error | `src/tier2/`, `test/tier2b.test.ts` | measured paired error on a live Claude agent — 20/20 vs 0/20, McNemar p≈2×10⁻⁶ |
 | **Tier 3** — overhead | `src/bench/` | what the fix *costs* per call (real crypto) |
 | Web observatory | `web/` | interactive launch → run → output UI, all four tiers |
-| ADR-0001 / ADR-0002 | `docs/` | the decision + alternatives; the experiment methodology |
 | MCP facade (reference) | `src/context-facade.ts` | how the core wires to an MCP server |
 
 ## The numbers (real, reproducible)
@@ -88,7 +87,6 @@ src/bench/overhead.ts, cli.ts        Tier 3 (overhead)
 src/context-facade.ts               MCP facade reference (needs the MCP SDK to run)
 test/*.test.ts                       the test suite
 results/*.json                       generated Tier 1 / 2a / 2b / 3 numbers (2b is a live measurement; regen with npm run tier2b)
-docs/ADR-0001-*.md, ADR-0002-*.md    decision record + experiment methodology
 web/                                 Vite + React + Tailwind observatory
 ```
 
