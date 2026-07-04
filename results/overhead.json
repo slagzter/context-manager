@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-07-04T15:43:09.814Z",
+  "iterations": 200000,
+  "perRetrieveOverheadNs": 4575.9137599999995,
+  "perRetrieveOverheadPct": 374.9514071926851,
+  "sessionOpenNs": 11238.246,
+  "results": [
+    {
+      "op": "retrieve (pinned)",
+      "iterations": 200000,
+      "nsPerOp": 5796.31557,
+      "opsPerSec": 172523.38799076117
+    },
+    {
+      "op": "retrieve (latest-only)",
+      "iterations": 200000,
+      "nsPerOp": 1220.40181,
+      "opsPerSec": 819402.2589986161
+    },
+    {
+      "op": "open_context_session (once/task)",
+      "iterations": 10000,
+      "nsPerOp": 11238.246,
+      "opsPerSec": 88981.85713322168
+    }
+  ]
+}

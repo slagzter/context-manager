@@ -1,0 +1,29 @@
+{
+  "name": "context-manager",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "sim": "tsx src/sim/cli.ts",
+    "bench": "tsx src/bench/cli.ts",
+    "tier2a": "tsx src/tier2/tier2a.cli.ts",
+    "tier2b": "tsx src/tier2/tier2b.cli.ts",
+    "web:install": "npm --prefix web install",
+    "web": "npm --prefix web run dev"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "tsx": "^4.22.5",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

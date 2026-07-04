@@ -1,0 +1,140 @@
+{
+  "generatedAt": "2026-07-04T15:43:21.615Z",
+  "params": {
+    "taskDurationSec": 120,
+    "trials": 20000,
+    "seed": 42,
+    "rates": [
+      0.5,
+      1,
+      2,
+      5,
+      10,
+      20
+    ]
+  },
+  "scenario": {
+    "task": "Sum the five counters (each read at the same, pinned version).",
+    "scope": [
+      "counter:0",
+      "counter:1",
+      "counter:2",
+      "counter:3",
+      "counter:4"
+    ],
+    "groundTruth": "15",
+    "artifacts": [
+      {
+        "id": "counter:0",
+        "v1": "counter = 1",
+        "v2": "counter = 11"
+      },
+      {
+        "id": "counter:1",
+        "v1": "counter = 2",
+        "v2": "counter = 12"
+      },
+      {
+        "id": "counter:2",
+        "v1": "counter = 3",
+        "v2": "counter = 13"
+      },
+      {
+        "id": "counter:3",
+        "v1": "counter = 4",
+        "v2": "counter = 14"
+      },
+      {
+        "id": "counter:4",
+        "v1": "counter = 5",
+        "v2": "counter = 15"
+      }
+    ]
+  },
+  "results": [
+    {
+      "publishRatePerHour": 0.5,
+      "pinned": {
+        "errors": 0,
+        "trials": 20000,
+        "errorRate": 0
+      },
+      "latestOnly": {
+        "errors": 1562,
+        "trials": 20000,
+        "errorRate": 0.0781
+      },
+      "exposure": 0.07995558537067682
+    },
+    {
+      "publishRatePerHour": 1,
+      "pinned": {
+        "errors": 0,
+        "trials": 20000,
+        "errorRate": 0
+      },
+      "latestOnly": {
+        "errors": 3049,
+        "trials": 20000,
+        "errorRate": 0.15245
+      },
+      "exposure": 0.15351827510938598
+    },
+    {
+      "publishRatePerHour": 2,
+      "pinned": {
+        "errors": 0,
+        "trials": 20000,
+        "errorRate": 0
+      },
+      "latestOnly": {
+        "errors": 5646,
+        "trials": 20000,
+        "errorRate": 0.2823
+      },
+      "exposure": 0.28346868942621084
+    },
+    {
+      "publishRatePerHour": 5,
+      "pinned": {
+        "errors": 0,
+        "trials": 20000,
+        "errorRate": 0
+      },
+      "latestOnly": {
+        "errors": 11288,
+        "trials": 20000,
+        "errorRate": 0.5644
+      },
+      "exposure": 0.5654017914929218
+    },
+    {
+      "publishRatePerHour": 10,
+      "pinned": {
+        "errors": 0,
+        "trials": 20000,
+        "errorRate": 0
+      },
+      "latestOnly": {
+        "errors": 16165,
+        "trials": 20000,
+        "errorRate": 0.80825
+      },
+      "exposure": 0.8111243971624382
+    },
+    {
+      "publishRatePerHour": 20,
+      "pinned": {
+        "errors": 0,
+        "trials": 20000,
+        "errorRate": 0
+      },
+      "latestOnly": {
+        "errors": 19229,
+        "trials": 20000,
+        "errorRate": 0.96145
+      },
+      "exposure": 0.9643260066527476
+    }
+  ]
+}

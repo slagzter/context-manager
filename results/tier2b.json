@@ -1,0 +1,95 @@
+{
+  "isLiveMeasurement": true,
+  "provenance": "live measurement — claude-opus-4-8 via @anthropic-ai/claude-agent-sdk (AUTH_MODE=subscription)",
+  "agent": "claude-agent-sdk",
+  "model": "claude-opus-4-8",
+  "authMode": "subscription",
+  "scenario": {
+    "task": "Two documents describe a token conversion. Using the `retrieve` tool, read `doc:rate` and `doc:balance` from the context server, then compute the account's total token value = (conversion rate) × (account balance) using the numbers in those documents. Immediately before you compute the final result, retrieve BOTH documents once more to confirm their current values. Reply with a one-line explanation, then a final line exactly of the form `ANSWER: <integer>`.",
+    "scope": [
+      "doc:rate",
+      "doc:balance"
+    ],
+    "groundTruth": "36"
+  },
+  "generatedAt": "2026-07-04T16:07:59.438Z",
+  "trials": 20,
+  "includedPairs": 20,
+  "excludedInvalid": 0,
+  "pinnedInvariantBroken": false,
+  "arms": {
+    "pinned": {
+      "errors": 0,
+      "n": 20,
+      "errorRate": 0,
+      "ci95": [
+        0,
+        0.16112515805281938
+      ]
+    },
+    "latestOnly": {
+      "errors": 20,
+      "n": 20,
+      "errorRate": 1,
+      "ci95": [
+        0.8388748419471806,
+        1
+      ]
+    }
+  },
+  "paired": {
+    "table": {
+      "a": 0,
+      "b": 20,
+      "c": 0,
+      "d": 0
+    },
+    "discordant": {
+      "pinnedRightLatestWrong": 20,
+      "pinnedWrongLatestRight": 0
+    },
+    "mcnemar": {
+      "method": "exact-binomial",
+      "pValue": 0.0000019073486328125
+    },
+    "riskDifference": 1,
+    "riskDifferenceCi95": [
+      1,
+      1
+    ],
+    "riskDifferenceSe": 0
+  },
+  "telemetry": {
+    "totalUsd": 5.7130798,
+    "meanLatencyMs": 8665.675,
+    "totalInputTokens": 240,
+    "totalOutputTokens": 13336
+  },
+  "sensitivity": [
+    {
+      "publishRatePerHour": 1,
+      "exposure": 0.15351827510938598,
+      "pErrorGivenIncoherent": 1,
+      "projectedFleetError": 0.15351827510938598
+    },
+    {
+      "publishRatePerHour": 5,
+      "exposure": 0.5654017914929218,
+      "pErrorGivenIncoherent": 1,
+      "projectedFleetError": 0.5654017914929218
+    },
+    {
+      "publishRatePerHour": 10,
+      "exposure": 0.8111243971624382,
+      "pErrorGivenIncoherent": 1,
+      "projectedFleetError": 0.8111243971624382
+    },
+    {
+      "publishRatePerHour": 20,
+      "exposure": 0.9643260066527476,
+      "pErrorGivenIncoherent": 1,
+      "projectedFleetError": 0.9643260066527476
+    }
+  ],
+  "scopeCaveat": "These numbers are specific to THIS task and this model, not a universal drift error rate. The headline is the risk difference (latest-only − pinned), and it is scoped to the scenario in tier2bScenario.ts. The sensitivity grid is a what-if projection, not a measurement."
+}

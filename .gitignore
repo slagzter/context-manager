@@ -1,0 +1,17 @@
+node_modules/
+dist/
+planning/
+.claude/
+CLAUDE.md
+docs/
+
+# Secrets & credentials — never commit. Keep the committed .env.example.
+.env
+.env.local
+.env.*.local
+!.env.example
+*.pem
+*.key
+
+# Tier 2b request/response transcripts (may contain task content).
+logs/
